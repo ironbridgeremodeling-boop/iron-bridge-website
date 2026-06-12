@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse Iron Bridge Remodeling's project gallery — kitchens, bathrooms, living spaces, outdoor projects, and whole-home transformations.">
+  <title>Project Gallery | Iron Bridge Remodeling</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link" aria-label="Iron Bridge Remodeling — Home">
+        <img src="assets/logo.svg" alt="Iron Bridge Remodeling">
+      </a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="map.html">Project Map</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary header-cta">Free Estimate</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="map.html">Project Map</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:0.5rem;text-align:center;">Free Estimate</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Portfolio</span>
+        <h1>Our Project Gallery</h1>
+        <p>Explore recent transformations across kitchens, bathrooms, living spaces, and more. Every photo represents a homeowner who trusted us with their vision.</p>
+        <a href="map.html" class="btn btn-dark" style="margin-top:1.5rem;">View Projects on Map</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="gallery-filters" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab">All Projects</button>
+          <button class="filter-btn" data-filter="kitchen" role="tab">Kitchens</button>
+          <button class="filter-btn" data-filter="bathroom" role="tab">Bathrooms</button>
+          <button class="filter-btn" data-filter="living" role="tab">Living Spaces</button>
+          <button class="filter-btn" data-filter="outdoor" role="tab">Outdoor</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <p class="gallery-loading">Loading projects…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Want Results Like These?</h2>
+        <p>Every project in our gallery started with a conversation. Yours can too.</p>
+        <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" role="dialog" aria-label="Image preview" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img src="" alt="">
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" alt="Iron Bridge Remodeling">
+          <p>Premium home remodeling built on partnership and craftsmanship. Serving homeowners who expect excellence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="map.html">Project Map</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="contact.html">Kitchen Remodeling</a></li>
+            <li><a href="contact.html">Bathroom Renovation</a></li>
+            <li><a href="contact.html">Whole-Home Remodel</a></li>
+            <li><a href="contact.html">Patio &amp; Outdoor Living</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+19362066428">(936) 206-6428</a></li>
+            <li><a href="mailto:ironbridgeremodeling@gmail.com">ironbridgeremodeling@gmail.com</a></li>
+            <li>Mon–Fri: 7am – 6pm</li>
+            <li>Sat: 8am – 2pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Iron Bridge Remodeling. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/gallery-data.js"></script>
+  <script src="js/gallery-store.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/gallery-public.js"></script>
+  <script src="js/easter-egg.js"></script>
+</body>
+</html>

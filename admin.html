@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Photo Upload | Iron Bridge Remodeling</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+  <div class="admin-wrap">
+    <div class="admin-header">
+      <img src="assets/logo.svg" alt="">
+      <h1>Job Site Photos</h1>
+      <p>Upload pictures to the website gallery</p>
+    </div>
+
+    <div id="storage-notice" class="storage-notice" hidden></div>
+
+    <!-- PIN Login -->
+    <div id="pin-screen" class="pin-screen">
+      <h2 style="text-align:center;font-size:1.15rem;margin-bottom:0.25rem;">Enter Your 6-Digit PIN</h2>
+      <p style="text-align:center;color:var(--text-muted);font-size:0.85rem;">No username needed</p>
+
+      <div class="pin-dots" aria-hidden="true">
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+      </div>
+
+      <div class="pin-keypad">
+        <button type="button" class="pin-key" data-key="1">1</button>
+        <button type="button" class="pin-key" data-key="2">2</button>
+        <button type="button" class="pin-key" data-key="3">3</button>
+        <button type="button" class="pin-key" data-key="4">4</button>
+        <button type="button" class="pin-key" data-key="5">5</button>
+        <button type="button" class="pin-key" data-key="6">6</button>
+        <button type="button" class="pin-key" data-key="7">7</button>
+        <button type="button" class="pin-key" data-key="8">8</button>
+        <button type="button" class="pin-key" data-key="9">9</button>
+        <button type="button" class="pin-key" data-key="clear">Clear</button>
+        <button type="button" class="pin-key" data-key="0">0</button>
+        <button type="button" class="pin-key pin-key-wide" data-key="enter">Enter</button>
+      </div>
+
+      <p id="pin-error" class="pin-error" role="alert"></p>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="admin-screen" class="admin-screen" hidden>
+
+      <div class="admin-card">
+        <h2>Step 1 — Pick a Category</h2>
+        <p class="step-hint">Where does this photo belong?</p>
+        <div id="category-buttons" class="category-buttons"></div>
+      </div>
+
+      <div class="admin-card">
+        <h2>Step 2 — Add a Photo</h2>
+        <p class="step-hint">Take a new picture or pick one from your phone</p>
+
+        <div class="photo-actions">
+          <button type="button" id="take-photo-btn" class="photo-btn">
+            <span class="icon">📷</span>
+            Take Photo
+          </button>
+          <button type="button" id="choose-photo-btn" class="photo-btn">
+            <span class="icon">🖼️</span>
+            From Gallery
+          </button>
+        </div>
+
+        <input type="file" id="photo-input" accept="image/*" capture="environment">
+
+        <div class="preview-area">
+          <div id="preview-placeholder" class="preview-placeholder">Your photo preview will appear here</div>
+          <img id="photo-preview" alt="Photo preview" hidden>
+        </div>
+
+        <label for="photo-title" style="display:block;font-size:0.85rem;font-weight:600;margin-bottom:0.4rem;color:var(--navy-700);">Project Name (optional)</label>
+        <input type="text" id="photo-title" class="admin-input" placeholder="e.g. Smith Kitchen Remodel">
+
+        <label for="photo-address" style="display:block;font-size:0.85rem;font-weight:600;margin-bottom:0.4rem;color:var(--navy-700);">Job Address (optional)</label>
+        <input type="text" id="photo-address" class="admin-input" placeholder="e.g. 13256 Meadow Creek Ln, Conroe, TX" autocomplete="street-address">
+        <p class="admin-field-hint">Leave blank if you don't want this job on the map. Add an address to drop a pin at that location.</p>
+
+        <button type="button" id="upload-btn" class="btn btn-primary upload-btn" disabled>Upload to Gallery</button>
+        <p id="upload-progress" class="upload-progress" hidden>Uploading…</p>
+      </div>
+
+      <div class="admin-card">
+        <h2>Your Uploads</h2>
+        <p class="step-hint">Photos you've added to the site</p>
+        <div id="uploaded-list" class="uploaded-list"></div>
+      </div>
+
+      <div class="admin-footer">
+        <button type="button" id="lock-btn" class="btn btn-dark lock-btn">🔒 Lock Admin</button>
+      </div>
+
+      <a href="gallery.html" class="back-link">← View public gallery</a>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/gallery-data.js"></script>
+  <script src="js/geocode.js"></script>
+  <script src="js/gallery-store.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
